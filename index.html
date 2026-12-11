@@ -4,153 +4,138 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="Matheus Fernandes Almeida">
-  <meta name="description" content="Matheus Fernandes Almeida, co-fundador da Orizzon Digital e estudante de Tecnologia em Sistemas para Internet na UTFPR. Automação de marketing, CRM e agentes de IA no WhatsApp.">
-  <meta property="og:title" content="Matheus Fernandes Almeida">
-  <meta property="og:description" content="Co-fundador da Orizzon Digital. Automação de marketing, CRM e agentes de IA no WhatsApp.">
-  <meta property="og:image" content="foto.jpg">
+  <meta name="description" content="Matheus Fernandes Almeida, co-fundador da Orizzon Digital e estudante de Tecnologia em Sistemas para Internet na UTFPR.">
   <title>Matheus Fernandes Almeida</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="topo">
-  <div class="container topo-inner">
-    <a href="#inicio" class="marca">Matheus<span>.</span></a>
-    <nav aria-label="Navegação principal">
-      <a href="#sobre">Sobre</a>
-      <a href="#orizzon">Orizzon Digital</a>
-      <a href="#formacao">Formação</a>
-      <a href="#contato" class="nav-cta">Contato</a>
-    </nav>
-  </div>
+  <a href="#inicio" class="marca">Matheus<span>.</span></a>
+  <nav aria-label="Navegação principal">
+    <a href="#sobre">Sobre</a>
+    <a href="#orizzon">Orizzon</a>
+    <a href="#formacao">Formação</a>
+    <a href="#contato">Contato</a>
+  </nav>
 </header>
 
 <main>
 
   <section id="inicio" class="hero">
-    <div class="container hero-grid">
-      <div class="hero-texto">
-        <p class="selo">Toledo, PR &middot; Brasil</p>
-        <h1>Matheus Fernandes Almeida</h1>
-        <p class="cargo">Co-fundador da <strong>Orizzon Digital</strong></p>
-        <p class="resumo">
-          Ajudo empresas a vender mais e trabalhar menos no manual, com automação de marketing,
-          CRM e agentes de inteligência artificial no WhatsApp.
-        </p>
-        <div class="botoes">
-          <a class="btn btn-primario" href="mailto:matheus_11mf@hotmail.com">Fale comigo</a>
-          <a class="btn btn-secundario" href="https://www.linkedin.com/in/matheus-fernandes-almeida-11547a231/" target="_blank" rel="noopener">LinkedIn</a>
-        </div>
-      </div>
-      <figure class="hero-foto">
+    <svg class="xadrez" aria-hidden="true" width="100%" height="100%">
+      <defs>
+        <pattern id="casas" width="110" height="110" patternUnits="userSpaceOnUse">
+          <rect width="110" height="110" fill="#fdf1e3"/>
+          <rect width="55" height="55" fill="#f5821f"/>
+          <rect x="55" y="55" width="55" height="55" fill="#f5821f"/>
+        </pattern>
+        <filter id="onda" x="-20%" y="-20%" width="140%" height="140%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.0032" numOctaves="1" seed="11"/>
+          <feDisplacementMap in="SourceGraphic" scale="160" xChannelSelector="R" yChannelSelector="G"/>
+        </filter>
+      </defs>
+      <rect x="-15%" y="-15%" width="130%" height="130%" fill="url(#casas)" filter="url(#onda)"/>
+    </svg>
+
+    <div class="hero-centro">
+      <figure class="retrato">
         <img src="foto.jpg" alt="Foto de Matheus Fernandes Almeida" width="720" height="960">
       </figure>
+      <div class="cartao">
+        <h1>Matheus Fernandes Almeida</h1>
+        <p class="cargo">Co-fundador da <strong>Orizzon Digital</strong></p>
+        <p class="local">Toledo, PR &middot; Brasil</p>
+      </div>
     </div>
   </section>
 
   <section id="sobre" class="secao">
-    <div class="container estreito">
+    <div class="conteudo">
       <p class="rotulo">Sobre</p>
-      <h2>Tecnologia aplicada a resultados de negócio</h2>
+      <h2>Automatizo o que é repetitivo para empresas venderem mais.</h2>
       <p>
-        Sou co-fundador da Orizzon Digital desde 2023 e estudante de Tecnologia em Sistemas
-        para Internet na Universidade Tecnológica Federal do Paraná (UTFPR), campus Toledo.
+        Sou co-fundador da Orizzon Digital desde 2023 e estudante de Tecnologia em Sistemas para
+        Internet na Universidade Tecnológica Federal do Paraná, campus Toledo. Gosto de entender
+        como as coisas funcionam por dentro e de construir soluções que rodam sozinhas.
       </p>
-      <p>
-        Gosto de entender como as coisas funcionam por dentro e de transformar tarefas repetitivas
-        em processos automáticos. No dia a dia, desenho e implemento fluxos que conectam
-        ferramentas, organizam o atendimento e liberam as equipes para o que realmente
-        precisa de atenção.
-      </p>
-      <ul class="numeros">
-        <li><strong>2023</strong><span>início da Orizzon Digital</span></li>
-        <li><strong>IA</strong><span>agentes de atendimento e vendas no WhatsApp</span></li>
-        <li><strong>TSI</strong><span>graduação na UTFPR</span></li>
-      </ul>
     </div>
   </section>
 
-  <section id="orizzon" class="secao secao-escura">
-    <div class="container">
-      <div class="cabecalho-secao">
-        <p class="rotulo">Empresa</p>
-        <h2>Orizzon Digital</h2>
-        <p>
-          Prestamos serviços digitais para empresas que querem crescer com processos mais
-          inteligentes. Do primeiro contato do cliente até o pós-venda, automatizamos o que
-          pode ser automatizado.
-        </p>
-      </div>
-      <div class="cards">
-        <article class="card">
-          <span class="card-icone" aria-hidden="true">01</span>
-          <h3>Automação de marketing</h3>
-          <p>Fluxos que captam, nutrem e qualificam leads sem trabalho manual, integrando as ferramentas que a empresa já usa.</p>
-        </article>
-        <article class="card">
-          <span class="card-icone" aria-hidden="true">02</span>
-          <h3>CRM</h3>
-          <p>Implantação e organização do funil de vendas para que nenhuma oportunidade se perca no caminho.</p>
-        </article>
-        <article class="card">
-          <span class="card-icone" aria-hidden="true">03</span>
-          <h3>Agentes de IA no WhatsApp</h3>
-          <p>Atendentes e SDRs com inteligência artificial que respondem, qualificam e agendam 24 horas por dia.</p>
-        </article>
-        <article class="card">
-          <span class="card-icone" aria-hidden="true">04</span>
-          <h3>Sistemas sob medida</h3>
-          <p>Painéis, integrações e ferramentas internas desenvolvidas para a realidade de cada cliente.</p>
-        </article>
-      </div>
-      <a class="link-site" href="https://orizzondigital.com" target="_blank" rel="noopener">Conheça a Orizzon Digital &rarr;</a>
+  <section id="orizzon" class="secao secao-laranja">
+    <div class="conteudo">
+      <p class="rotulo">Empresa</p>
+      <h2>Orizzon Digital</h2>
+      <p>
+        Serviços digitais para empresas que querem que o marketing e as vendas funcionem com
+        menos esforço e mais resultado.
+      </p>
+      <ol class="servicos">
+        <li>
+          <span class="num">01</span>
+          <div>
+            <h3>Automação de marketing</h3>
+            <p>Fluxos que captam, nutrem e qualificam leads sem trabalho manual.</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">02</span>
+          <div>
+            <h3>CRM</h3>
+            <p>Funil de vendas organizado para que nenhuma oportunidade se perca.</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">03</span>
+          <div>
+            <h3>Agentes de inteligência artificial</h3>
+            <p>Agentes que atuam no marketing, conversando e qualificando clientes a qualquer hora.</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">04</span>
+          <div>
+            <h3>Sistemas sob medida</h3>
+            <p>Painéis, integrações e ferramentas internas para cada cliente.</p>
+          </div>
+        </li>
+      </ol>
+      <a class="link-texto" href="https://orizzondigital.com" target="_blank" rel="noopener">orizzondigital.com &rarr;</a>
     </div>
   </section>
 
   <section id="formacao" class="secao">
-    <div class="container estreito">
+    <div class="conteudo">
       <p class="rotulo">Formação</p>
-      <h2>Educação</h2>
-      <div class="linha-tempo">
-        <div class="item-tempo">
-          <p class="periodo">Em andamento &middot; previsão de conclusão em 2027</p>
-          <h3>Tecnologia em Sistemas para Internet (TSI)</h3>
-          <p><a href="https://www.utfpr.edu.br/" target="_blank" rel="noopener">Universidade Tecnológica Federal do Paraná (UTFPR)</a> &middot; Toledo, PR</p>
-          <ul class="tags">
-            <li>Desenvolvimento web</li>
-            <li>Banco de dados e SQL</li>
-            <li>Integração de sistemas</li>
-            <li>Redes e infraestrutura</li>
-          </ul>
-        </div>
-      </div>
+      <h2>Tecnologia em Sistemas para Internet</h2>
+      <p>
+        <a href="https://www.utfpr.edu.br/" target="_blank" rel="noopener">Universidade Tecnológica Federal do Paraná (UTFPR)</a>,
+        campus Toledo. Em andamento, com conclusão prevista para 2027.
+      </p>
     </div>
   </section>
 
-  <section id="contato" class="secao secao-contato">
-    <div class="container estreito centro">
+  <section id="contato" class="secao contato">
+    <div class="conteudo">
       <p class="rotulo">Contato</p>
       <h2>Vamos conversar?</h2>
-      <p>Para projetos, automações ou parcerias, é só chamar.</p>
-      <a class="email-grande" href="mailto:matheus_11mf@hotmail.com">matheus_11mf@hotmail.com</a>
-      <ul class="redes">
-        <li><a href="https://www.linkedin.com/in/matheus-fernandes-almeida-11547a231/" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://github.com/mathsfa" target="_blank" rel="noopener">GitHub</a></li>
-        <li><a href="https://www.instagram.com/mathsfa/" target="_blank" rel="noopener">Instagram</a></li>
-        <li><a href="https://orizzondigital.com" target="_blank" rel="noopener">orizzondigital.com</a></li>
-      </ul>
+      <p>Para projetos, automações ou parcerias:</p>
+      <a class="email" href="mailto:matheus_11mf@hotmail.com">matheus_11mf@hotmail.com</a>
+      <p class="redes">
+        <a href="https://www.linkedin.com/in/matheus-fernandes-almeida-11547a231/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/mathsfa" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.instagram.com/mathsfa/" target="_blank" rel="noopener">Instagram</a>
+      </p>
     </div>
   </section>
 
 </main>
 
 <footer class="rodape">
-  <div class="container">
-    <p>&copy; 2026 Matheus Fernandes Almeida &middot; Orizzon Digital</p>
-  </div>
+  <p>Matheus Fernandes Almeida &middot; 2026</p>
 </footer>
 
 </body>
